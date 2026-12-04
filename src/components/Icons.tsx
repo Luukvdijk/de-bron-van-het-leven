@@ -85,3 +85,29 @@ export const CloseIcon = (p: IconProps) => (
 );
 
 export const stepIcons = { music: MusicIcon, child: ChildIcon, cup: CupIcon, pin: PinIcon };
+
+export const CrossIcon = (p: IconProps) => (
+  <svg {...base} {...p}>
+    <path d="M12 3v18M7 8.5h10" />
+  </svg>
+);
+
+export const DoveIcon = (p: IconProps) => (
+  <svg {...base} {...p}>
+    <path d="M3 13c4 0 6-2 8-5l2 3 8-6c-1 6-4 11-10 12-3 .5-6-1-8-4Z" />
+    <path d="M11 8 9 4" />
+  </svg>
+);
+
+export const PlayIcon = (p: IconProps) => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" {...p}>
+    <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" />
+  </svg>
+);
+
+export const ClockIcon = (p: IconProps) => (
+  <svg {...base} {...p}>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M12 7v5l3 2" />
+  </svg>
+);

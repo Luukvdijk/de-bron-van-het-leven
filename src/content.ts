@@ -276,3 +276,32 @@ export const testimonials = [
   },
 ];
 
+
+// Extra content for the two design proposals (/ontwerp-1 and /ontwerp-2).
+export const big = {
+  dance: { src: `${uploads}/2023/04/9.jpg`, alt: "Vrouwen dansen met oranje en gele doeken" },
+  worship: { src: `${uploads}/2023/04/2.jpg`, alt: "Gemeenteleden tijdens de eredienst" },
+  flags: { src: `${uploads}/2023/04/IMG-20230409-WA0000.jpg`, alt: "Kinderen en volwassenen dansen met kleurrijke vlaggen" },
+  preaching: { src: `${uploads}/2019/05/IMG_0020.jpg`, alt: "Prediking voor de gemeente" },
+  redFlag: { src: `${uploads}/2023/04/4.jpg`, alt: "Aanbidding met een rode vlag" },
+};
+
+export const scripture = {
+  text: "Indien openbaring ontbreekt, verwildert het volk.",
+  ref: "Spreuken 29:18a",
+};
+
+export const sermons = [
+  { title: "De kracht van aanbidding", speaker: "Apostel Ivan van Geene", date: "Zondag 30 november", image: photos.preaching },
+  { title: "Hoop in de wachttijd", speaker: "Apostel Joyce van Geene", date: "Zondag 23 november", image: photos.congregation },
+  { title: "Wandelen in het licht", speaker: "Apostel Ivan van Geene", date: "Zondag 16 november", image: photos.shofar },
+];
+
+export const designNav = [
+  { href: "#over-ons", label: "Over ons" },
+  { href: "#samenkomsten", label: "Samenkomsten" },
+  { href: "#diensten", label: "Diensten" },
+  { href: "#agenda", label: "Agenda" },
+  { href: "#fotos", label: "Foto's" },
+  { href: "#contact", label: "Contact" },
+];
