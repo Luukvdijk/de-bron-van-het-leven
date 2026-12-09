@@ -30,9 +30,9 @@ export function Header2() {
           <a href="#top" aria-label="De Bron van het Levende Woord, naar boven">
             <Wordmark2 />
           </a>
-          <nav className="hidden items-center gap-1 lg:flex" aria-label="Hoofdmenu">
+          <nav className="hidden items-center gap-1 xl:flex" aria-label="Hoofdmenu">
             {designNav.map((item) => (
-              <a key={item.href} href={item.href} className="rounded-full px-4 py-2 text-step-0 text-[#3f3f46] transition hover:bg-[#fff1e8] hover:text-[#c4410e]">
+              <a key={item.href} href={item.href} className="whitespace-nowrap rounded-full px-4 py-2 text-step-0 text-[#3f3f46] transition hover:bg-[#fff1e8] hover:text-[#c4410e]">
                 {item.label}
               </a>
             ))}
@@ -47,7 +47,7 @@ export function Header2() {
               aria-expanded={open}
               aria-controls="menu-2"
               aria-label={open ? "Menu sluiten" : "Menu openen"}
-              className="grid size-11 place-items-center rounded-full hover:bg-black/5 lg:hidden"
+              className="grid size-11 place-items-center rounded-full hover:bg-black/5 xl:hidden"
             >
               {open ? <CloseIcon className="size-6" /> : <MenuIcon className="size-6" />}
             </button>
@@ -55,7 +55,7 @@ export function Header2() {
         </div>
       </header>
       {open && (
-        <div id="menu-2" className="fixed inset-0 z-40 overflow-y-auto bg-white px-6 pt-32 pb-10 lg:hidden">
+        <div id="menu-2" className="fixed inset-0 z-40 overflow-y-auto bg-white px-6 pt-32 pb-10 xl:hidden">
           <nav className="flex flex-col pt-2" aria-label="Mobiel menu">
             {designNav.map((item) => (
               <a
