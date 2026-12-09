@@ -23,23 +23,23 @@ export function Header1() {
           scrolled || open ? "bg-[#202020] shadow-[0_8px_30px_-12px_rgb(0_0_0/0.5)]" : "bg-transparent"
         }`}
       >
-        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-5 sm:px-8">
+        <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-6 sm:px-8">
           <a href="#top" className="shrink-0" aria-label="De Bron van het Levende Woord, naar boven">
             <Image src={photos.logo.src} alt={photos.logo.alt} width={photos.logo.width} height={photos.logo.height} className="h-12 w-auto" preload />
           </a>
-          <nav className="hidden items-center gap-7 lg:flex" aria-label="Hoofdmenu">
+          <nav className="hidden items-center gap-8 lg:flex" aria-label="Hoofdmenu">
             {designNav.map((item) => (
-              <a key={item.href} href={item.href} className="text-[0.95rem] font-medium text-white/85 transition-colors hover:text-[#ffc11f]">
+              <a key={item.href} href={item.href} className="text-step-0 text-white/85 transition-colors hover:text-[#ffc11f]">
                 {item.label}
               </a>
             ))}
           </nav>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-4">
             <a
               href="#geven"
-              className="hidden rounded-full bg-[#f5571c] px-5 py-2.5 text-sm font-bold uppercase tracking-wide text-white transition hover:bg-[#d9470f] sm:inline-flex"
+              className="hidden rounded-full bg-[#f5571c] px-6 py-4 text-step-n1 font-bold uppercase tracking-wide text-white transition hover:bg-[#d9470f] sm:inline-flex"
             >
-              Doneren
+              <span className="cap-trim">Doneren</span>
             </a>
             <button
               type="button"
@@ -55,17 +55,17 @@ export function Header1() {
         </div>
       </header>
       {open && (
-        <div id="menu-1" className="fixed inset-0 z-40 overflow-y-auto bg-[#202020] px-5 pt-32 pb-10 lg:hidden">
+        <div id="menu-1" className="fixed inset-0 z-40 overflow-y-auto bg-[#202020] px-6 pt-32 pb-10 lg:hidden">
           <nav className="flex flex-col border-t border-white/10 pt-4" aria-label="Mobiel menu">
             {designNav.map((item) => (
-              <a key={item.href} href={item.href} onClick={() => setOpen(false)} className="border-b border-white/10 py-4 text-xl font-medium text-white">
+              <a key={item.href} href={item.href} onClick={() => setOpen(false)} className="border-b border-white/10 py-4 text-step-1 text-white">
                 {item.label}
               </a>
             ))}
           </nav>
-          <a href="#geven" onClick={() => setOpen(false)} className="mt-8 inline-flex rounded-full bg-[#f5571c] px-6 py-3 font-bold uppercase tracking-wide text-white">
-            Doneren
-          </a>
+          <a href="#geven" onClick={() => setOpen(false)} className="mt-8 inline-flex rounded-full bg-[#f5571c] px-6 py-4 font-bold uppercase tracking-wide text-white">
+              <span className="cap-trim">Doneren</span>
+            </a>
         </div>
       )}
     </>
