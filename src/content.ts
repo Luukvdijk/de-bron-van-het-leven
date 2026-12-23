@@ -49,7 +49,7 @@ export const photos = {
 export const gallery = [
   { src: `${uploads}/2023/04/4-1024x682.jpg`, alt: "Aanbidding met een rode vlag" },
   { src: `${uploads}/2023/04/13-1024x682.jpg`, alt: "Kinderen dansen voorin de zaal" },
-  { src: `${uploads}/2023/04/6-1024x683.jpg`, alt: "Dansers en een sjofar" },
+  { src: `${uploads}/2023/04/6-1024x683.jpg`, alt: "Twee vrouwen blazen op de sjofar" },
   { src: `${uploads}/2019/05/IMG_0002-1024x683.jpg`, alt: "De band op het podium" },
   { src: `${uploads}/2023/04/10-1024x682.jpg`, alt: "Feestelijk gedekte tafels" },
   { src: `${uploads}/2023/04/5-1024x682.jpg`, alt: "Een groep met hun certificaat" },
