@@ -15,15 +15,6 @@ export const site = {
   leaders: "Apostel Ivan & Joyce van Geene",
 };
 
-export const nav = [
-  { href: "#bezoek", label: "Eerste bezoek" },
-  { href: "#over-ons", label: "Over ons" },
-  { href: "#samenkomsten", label: "Samenkomsten" },
-  { href: "#agenda", label: "Agenda" },
-  { href: "#ontstaan", label: "Ons verhaal" },
-  { href: "#contact", label: "Contact" },
-];
-
 const uploads = "https://www.bronvhlevendewoord.nl/wp-content/uploads";
 
 export const photos = {
@@ -64,43 +55,6 @@ export const gallery = [
   { src: `${uploads}/2023/04/5-1024x682.jpg`, alt: "Een groep met hun certificaat" },
   { src: `${uploads}/2023/04/12-1024x682.jpg`, alt: "Jongeren dansen samen" },
 ];
-
-export const hero = {
-  intro:
-    "Een plek van aanbidding, herstel en verbondenheid in Almere. Elke zondag om 10:00 uur zijn jij en je gezin van harte welkom.",
-};
-
-export const visit = {
-  intro:
-    "Wil je meer weten over het geloof in God als de Vader, de Zoon en de Heilige Geest? Dan zijn jij en je gezin van harte welkom.",
-  steps: [
-    {
-      icon: "music",
-      when: "Elke zondag, 10:00 uur",
-      title: "De eredienst",
-      text: "We komen samen om God te aanbidden, met gebed, zang, bijbellezing en de prediking van het Woord.",
-    },
-    {
-      icon: "child",
-      when: "Tijdens de dienst",
-      title: "Kinderfeest voor 0 tot 11 jaar",
-      text: "De kinderen leren op een speelse manier over God en hebben plezier met elkaar.",
-    },
-    {
-      icon: "cup",
-      when: "Na afloop",
-      title: "Koffie en een broodje",
-      text: "Na de dienst nodigen we je graag uit om elkaar in een ontspannen sfeer te ontmoeten, te praten en te genieten van een kopje koffie en een broodje.",
-    },
-    {
-      icon: "pin",
-      when: "Waar",
-      title: "Transistorstraat 18, Almere",
-      text: "Je vindt ons op Transistorstraat 18, 1322 CE Almere.",
-      link: { href: site.mapsUrl, label: "Plan je route" },
-    },
-  ],
-};
 
 export const about = {
   statementStart: "Wij zijn een gemeenschap met een apostolisch-profetische roeping om de",
@@ -215,12 +169,6 @@ export const gatherings: Gathering[] = [
     inAgenda: true,
   },
 ];
-
-export const gatheringGroups = [
-  { id: "zondag", label: "Op zondag" },
-  { id: "week", label: "Doordeweeks" },
-  { id: "ontmoeting", label: "Voor mannen en vrouwen" },
-] as const;
 
 export const story = {
   intro: "Onze kerkgemeenschap heeft Jezus Christus als grondlegger en hoeksteen.",

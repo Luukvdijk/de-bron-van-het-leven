@@ -54,12 +54,6 @@ export const MailIcon = (p: IconProps) => (
   </svg>
 );
 
-export const HeartIcon = (p: IconProps) => (
-  <svg {...base} {...p}>
-    <path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z" />
-  </svg>
-);
-
 export const ArrowIcon = (p: IconProps) => (
   <svg {...base} {...p}>
     <path d="M5 12h14m-5-5 5 5-5 5" />
@@ -83,8 +77,6 @@ export const CloseIcon = (p: IconProps) => (
     <path d="M6 6l12 12M18 6 6 18" />
   </svg>
 );
-
-export const stepIcons = { music: MusicIcon, child: ChildIcon, cup: CupIcon, pin: PinIcon };
 
 export const CrossIcon = (p: IconProps) => (
   <svg {...base} {...p}>
